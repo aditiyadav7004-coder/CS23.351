@@ -375,7 +375,33 @@ if not found:
 
 ## ALGORITHM:
 ```python
-Function Main    Declare Integer Array arr[5]    Declare Integer key    Declare Integer i    Declare Boolean found    Assign arr[0] = 10    Assign arr[1] = 20    Assign arr[2] = 30    Assign arr[3] = 40    Assign arr[4] = 50    Assign i = 0    Assign found = False    Input key    While i < 5 AND found = False        If arr[i] == key            Assign found = True        Else            Assign i = i + 1        End    End    If found == True        Output "Element Found"    Else        Output "Element not found"    End End
+Function Main
+   Declare Integer Array arr[5]
+   Declare Integer key
+   Declare Integer i
+   Declare Boolean found
+   
+   Assign arr[0] = 10
+   Assign arr[1] = 20
+   Assign arr[2] = 30
+   Assign arr[3] = 40
+   Assign arr[4] = 50
+   Assign i = 0
+   Assign found = False
+   Input key
+   While i < 5 AND found = False
+        If arr[i] == key
+            Assign found = True
+        Else
+            Assign i = i + 1
+        End
+    End
+   If found == True
+       Output "Element Found"
+    Else
+        Output "Element not found"
+    End
+ End
 ```
 
 ## FLOWCHART:<img width="595" height="796" alt="image" src="https://github.com/user-attachments/assets/95062acb-7ad7-455f-ba31-b5413a6c0ef3" />
@@ -406,10 +432,43 @@ print("Largest element =", largest)
 
 ## ALGORITHM:
 ```python
+Function Main
+    Declare Integer Array arr[5]
+    Declare Integer key, low, high, mid
+    Declare Boolean found
 
+
+    Assign arr[0] = 10
+    Assign arr[1] = 20
+    Assign arr[2] = 30
+    Assign arr[3] = 40
+    Assign arr[4] = 50
+    Assign low = 0
+    Assign high = 4
+    Assign found = False
+    Input key
+    While low <= high AND found = False
+        Assign mid = (low + high) / 2
+        If arr[mid] = key
+            Assign found = True
+        Else
+            If arr[mid] < key
+                Assign low = mid + 1
+            Else
+                Assign high = mid - 1
+            End
+       End
+ End
+ If found = True
+     Output "Element found at index " & mid
+ Else
+     Output "Element not found"
+   End
+ End
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="572" height="838" alt="image" src="https://github.com/user-attachments/assets/68dd86bd-dd68-46c2-a32d-56bc63ddcfa9" />
+
 
 
 
@@ -434,12 +493,6 @@ print("Smallest element =", smallest)
 <img width="716" height="207" alt="image" src="https://github.com/user-attachments/assets/f37998da-7117-4896-99cc-ffe7ebb52ff7" />
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 
@@ -470,9 +523,46 @@ print("Ascending order:", arr)
 ## ALGORITHM:
 ```python
 
+Function Main
+    Declare Integer n, i, j, temp
+    Declare Integer Array arr[100]
+
+    Output "Enter the size of the array:"
+    Input n
+
+    Assign i = 0
+    While i < n
+        Output "Enter element:"
+        Input arr[i]
+        Assign i = i + 1
+    End
+
+    Assign i = 0
+    While i < n - 1
+        Assign j = 0
+        While j < n - 1 - i
+            If arr[j] > arr[j + 1]
+                Assign temp = arr[j]
+                Assign arr[j] = arr[j + 1]
+                Assign arr[j + 1] = temp
+            End
+            Assign j = j + 1
+        End
+        Assign i = i + 1
+    End
+
+    Output "Sorted array in ascending order:"
+    Assign i = 0
+    While i < n
+        Output arr[i]
+        Assign i = i + 1
+    End
+End
+
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="371" height="657" alt="image" src="https://github.com/user-attachments/assets/2b804cf2-ef92-42cb-9cb9-b966880a1a29" />
+
 
 
 
@@ -499,12 +589,6 @@ print("Descending order:", arr)
 
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 
@@ -531,9 +615,35 @@ print("Updated array:", arr)
 ## ALGORITHM:
 ```python
 
+Function Main
+    Declare Integer n, i, element, newElement
+    Declare Integer Array arr[100]
+
+    Output "Enter the size of the array:"
+    Input n
+    Assign i = 0
+
+    While i < n
+        Output "Enter element:"
+        Input arr[i]
+        Assign i = i + 1
+    End
+
+    Output "Enter element to insert:"
+    Input newElement
+    Assign arr[n] = newElement
+    Assign i = 0
+
+    While i < n + 1
+        Output arr[i]
+        Assign i = i + 1
+    End
+End
+
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="365" height="826" alt="image" src="https://github.com/user-attachments/assets/3c8fb501-a397-4545-8458-1566c1ed1b50" />
+
 
 
 
@@ -563,9 +673,45 @@ else:
 ## ALGORITHM:
 ```python
 
+Function Main
+    Declare Integer Array arr[100]
+    Declare Integer n, i, j, element, newElement, pos
+
+    Output "Enter the size of the array:"
+    Input n
+    Assign i = 0
+
+    While i < n
+        Output "Enter element:"
+        Input arr[i]
+        Assign i = i + 1
+    End
+
+    Output "Enter element to insert:"
+    Input newElement
+    Output "Enter position:"
+    Input pos
+
+    Assign i = n
+    While i >= pos
+        Assign arr[i] = arr[i - 1]
+        Assign i = i - 1
+    End
+
+    Assign arr[pos - 1] = newElement
+    Output "Array after insertion:"
+    Assign i = 0
+
+    While i < n + 1
+        Output arr[i]
+        Assign i = i + 1
+    End
+End
+
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="367" height="727" alt="image" src="https://github.com/user-attachments/assets/9bc297a5-dd1b-4270-9303-2e4153657045" />
+
 
 
 
@@ -593,9 +739,43 @@ else:
 ## ALGORITHM:
 ```python
 
+Function Main
+    Declare Integer n, i, element, pos
+    Declare Integer Array arr[100]
+
+    Output "Enter the size of the array:"
+    Input n
+    Assign i = 0
+
+    While i < n
+        Output "Enter element:"
+        Input arr[i]
+        Assign i = i + 1
+    End
+
+    Output "Enter position to delete:"
+    Input pos
+    Assign i = pos - 1
+
+    While i < n - 1
+        Assign arr[i] = arr[i + 1]
+        Assign i = i + 1
+    End
+
+    Assign n = n - 1
+    Output "Array after deletion:"
+    Assign i = 0
+
+    While i < n
+        Output arr[i]
+        Assign i = i + 1
+    End
+End
+
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="207" height="457" alt="image" src="https://github.com/user-attachments/assets/34207c6d-64c7-4f62-925a-2937507d7836" />
+
 
 
 
@@ -623,9 +803,57 @@ else:
 ## ALGORITHM:
 ```python
 
+Function Main
+    Declare Integer n, i, element, value, index
+    Declare Integer Array arr[100]
+
+    Output "Enter the size of the array:"
+    Input n
+    Assign i = 0
+
+    While i < n
+        Output "Enter element:"
+        Input arr[i]
+        Assign i = i + 1
+    End
+
+    Output "Enter value to delete:"
+    Input value
+    Assign index = -1
+    Assign i = 0
+
+    While i < n
+        If arr[i] == value and index == -1
+            Assign index = i
+        End
+        Assign i = i + 1
+    End
+
+    If index != -1
+        Assign i = index
+        While i < n - 1
+            Assign arr[i] = arr[i + 1]
+            Assign i = i + 1
+        End
+        Assign n = n - 1
+        Output "Element deleted successfully:"
+    Else
+        Output "Element not found:"
+    End
+
+    Output "Array after deletion:"
+    Assign i = 0
+
+    While i < n
+        Output arr[i]
+        Assign i = i + 1
+    End
+End
+
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="207" height="457" alt="image" src="https://github.com/user-attachments/assets/467bda6a-150e-42b6-988e-677613c7450a" />
+
 
 
 
@@ -670,14 +898,6 @@ bellman_ford(None, vertices, edges, source)
 
 <img width="517" height="397" alt="image" src="https://github.com/user-attachments/assets/695bd9fc-5a8b-4d05-bb7a-3f24184f39de" />
 
-
-
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 <a id="assignment-19"></a>
@@ -733,12 +953,6 @@ dijkstra(graph, source)
 <img width="696" height="363" alt="image" src="https://github.com/user-attachments/assets/48809ead-4fa9-4581-b536-0af984516e96" />
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 <a id="assignment-20"></a>
 ## Assignment 20 - Depth First Search (DFS)
@@ -773,14 +987,6 @@ dfs(graph, 'A')
 
 <img width="218" height="145" alt="image" src="https://github.com/user-attachments/assets/e7d8db08-d29b-4034-9fd0-e63669c9fed7" />
 
-
-
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 <a id="assignment-21"></a>
 ## Assignment 21 - Breadth First Search (BFS)
@@ -821,14 +1027,6 @@ bfs(graph, 'A')
 <img width="200" height="197" alt="image" src="https://github.com/user-attachments/assets/b43ebfdb-3fd8-4524-af03-11c92a33d68e" />
 
 
-
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
-
 <a id="assignment-22"></a>
 ## Assignment 22 - Graph Creation Using User Input
 ## CODE:
@@ -861,13 +1059,6 @@ for vertex in graph:
 
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
-
 <a id="assignment-23"></a>
 ## Assignment 23 - Represent Given Directed Graphs
 ## CODE:
@@ -889,13 +1080,6 @@ for vertex in graph:
 
 <img width="282" height="197" alt="image" src="https://github.com/user-attachments/assets/c3ccca8b-ee57-418f-afc0-59a1a5b73550" />
 
-
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 <a id="assignment-24"></a>
@@ -935,12 +1119,6 @@ g.display()
 <img width="331" height="225" alt="image" src="https://github.com/user-attachments/assets/b39cf88c-ebd2-4ea6-8b48-39209cf39281" />
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 <a id="assignment-25"></a>
@@ -968,12 +1146,6 @@ else:
 <img width="380" height="182" alt="image" src="https://github.com/user-attachments/assets/33579b94-003e-48cb-82e5-7e90c89c8c1e" />
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 <a id="assignment-26"></a>
 ## Assignment 26 - Sum of Numbers Using Recursion
@@ -1000,12 +1172,6 @@ else:
 
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 <a id="assignment-27"></a>
 ## Assignment 27 - Factorial Using Recursion
@@ -1032,12 +1198,6 @@ else:
 
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 <a id="assignment-28"></a>
 ## Assignment 28 - Delete Element by Value in Array
@@ -1061,12 +1221,6 @@ else:
 
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 <a id="assignment-29"></a>
 ## Assignment 29 - Graphs
@@ -1088,17 +1242,6 @@ for node in graph:
 ## OUTPUT:
 <img width="448" height="210" alt="image" src="https://github.com/user-attachments/assets/00616e57-92ed-4ed4-be5d-36c293d42c1e" />
 
-## ALGORITHM:
-```python
-1. Start.
-2. Create a graph using an adjacency list.
-3. Store connected vertices for each node.
-4. Traverse each node of the graph.
-5. Display each node and its adjacent vertices.
-6. Stop.
-```
-
-## FLOWCHART:
 
 <a id="assignment-30"></a>
 ## Assignment 30 - Graphs 2 (Adjacency Matrix)
@@ -1123,19 +1266,6 @@ for row in graph:
 
 <img width="420" height="227" alt="image" src="https://github.com/user-attachments/assets/b0a0595c-86a9-4a44-bef9-002a93ef3641" />
 
-## ALGORITHM:
-```python
-1. Start.
-2. Define the number of vertices.
-3. Create an adjacency matrix filled with zeros.
-4. Define the edges of the graph.
-5. Mark 1 at the positions of connected vertices.
-6. Display the adjacency matrix.
-7. Stop.
-
-```
-
-## FLOWCHART:
 
 
 <a id="assignment-31"></a>
@@ -1182,8 +1312,6 @@ while queue:
 9. Stop.
 ```
 
-## FLOWCHART:
-
 
 
 <a id="assignment-32"></a>
@@ -1227,7 +1355,6 @@ dfs(0)
 9. Stop.
 ```
 
-## FLOWCHART:
 
 
 
@@ -1262,9 +1389,6 @@ for node in graph:
 6. Stop.
 ```
 
-## FLOWCHART:
-
-
 
 
 <a id="assignment-34"></a>
@@ -1295,10 +1419,6 @@ for node in graph:
 5. Display the vertex and its adjacent vertices with weights.
 6. Stop.
 ```
-
-## FLOWCHART:
-
-
 
 
 <a id="assignment-35"></a>
@@ -1332,8 +1452,6 @@ for node in graph:
 
 ```
 
-## FLOWCHART:
-
 
 
 <a id="assignment-36"></a>
@@ -1365,7 +1483,6 @@ for node in graph:
 6. Stop.
 ```
 
-## FLOWCHART:
 
 
 <a id="assignment-37"></a>
@@ -1397,9 +1514,6 @@ for node in graph:
 5. Display the vertex and its connected vertices with weights.
 6. Stop.
 ```
-
-## FLOWCHART:
-
 
 
 <a id="assignment-38"></a>
@@ -1456,8 +1570,6 @@ for node in dist:
 11. Stop.
 ```
 
-## FLOWCHART:
-
 
 <a id="assignment-39"></a>
 ## Assignment 39 - Bellman Ford Algorithm
@@ -1513,8 +1625,6 @@ else:
 11. Stop.
 ```
 
-## FLOWCHART:
-
 
 <a id="assignment-40"></a>
 ## Assignment 40 - Execution Time
@@ -1559,7 +1669,7 @@ print("Execution time:", end - start, "seconds")
 
 ```
 
-## FLOWCHART:
+
 
 <a id="assignment-41"></a>
 ## Assignment 41 - Memory Used
@@ -1590,7 +1700,7 @@ print("Memory used:", memory, "bytes")
 6. Stop.
 ```
 
-## FLOWCHART:
+
 
 
 
