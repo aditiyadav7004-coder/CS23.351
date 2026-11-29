@@ -987,96 +987,260 @@ else:
 
 ## FLOWCHART:
 
-## Assignment 18 - 
+## Assignment 29 - Graphs
 ## CODE:
 ```
+graph = {
+    0: [1, 2],
+    1: [0, 3],
+    2: [0, 3],
+    3: [1, 2]
+}
+
+for node in graph:
+    print(node, ":", graph[node])
+
+
+```
+
+## OUTPUT:
+<img width="448" height="210" alt="image" src="https://github.com/user-attachments/assets/00616e57-92ed-4ed4-be5d-36c293d42c1e" />
+
+## ALGORITHM:
+```python
+1. Start.
+2. Create a graph using an adjacency list.
+3. Store connected vertices for each node.
+4. Traverse each node of the graph.
+5. Display each node and its adjacent vertices.
+6. Stop.
+```
+
+## FLOWCHART:
+
+## Assignment 30 - Graphs 2 (Adjacency Matrix)
+## CODE:
+```
+n = 4
+graph = [[0] * n for i in range(n)]
+
+edges = [(0, 1), (0, 2), (1, 3), (2, 3)]
+
+for u, v in edges:
+    graph[u][v] = 1
+    graph[v][u] = 1
+
+for row in graph:
+    print(row)
 
 
 ```
 
 ## OUTPUT:
 
-
+<img width="420" height="227" alt="image" src="https://github.com/user-attachments/assets/b0a0595c-86a9-4a44-bef9-002a93ef3641" />
 
 ## ALGORITHM:
 ```python
+1. Start.
+2. Define the number of vertices.
+3. Create an adjacency matrix filled with zeros.
+4. Define the edges of the graph.
+5. Mark 1 at the positions of connected vertices.
+6. Display the adjacency matrix.
+7. Stop.
 
 ```
 
 ## FLOWCHART:
 
-## Assignment 18 - 
+
+## Assignment 31 - BFS (Breadth First Search)
 ## CODE:
 ```
+graph = {
+    0: [1, 2],
+    1: [0, 3],
+    2: [0, 3],
+    3: [1, 2]
+}
 
+visited = []
+queue = [0]
+
+while queue:
+    node = queue.pop(0)
+
+    if node not in visited:
+        print(node, end=" ")
+        visited.append(node)
+
+        for i in graph[node]:
+            if i not in visited:
+                queue.append(i)
 
 ```
 
 ## OUTPUT:
 
-
+<img width="410" height="216" alt="image" src="https://github.com/user-attachments/assets/401899ee-2bf0-41e0-b3e6-4740122fe2bf" />
 
 ## ALGORITHM:
 ```python
-
+1. Start.
+2. Create a graph using an adjacency list.
+3. Initialize an empty visited list and a queue.
+4. Insert the starting node into the queue.
+5. Remove the first node from the queue.
+6. If the node is not visited, print it and mark it as visited.
+7. Add all unvisited adjacent nodes to the queue.
+8. Repeat until the queue becomes empty.
+9. Stop.
 ```
 
 ## FLOWCHART:
 
 
-## Assignment 18 - 
+
+## Assignment 32 - DFS (Depth First Search)
 ## CODE:
 ```
+graph = {
+    0: [1, 2],
+    1: [0, 3],
+    2: [0, 3],
+    3: [1, 2]
+}
 
+visited = set()
+
+def dfs(node):
+    if node not in visited:
+        print(node, end=" ")
+        visited.add(node)
+
+        for i in graph[node]:
+            dfs(i)
+
+dfs(0)
+
+```
+
+## OUTPUT:
+<img width="457" height="207" alt="image" src="https://github.com/user-attachments/assets/ea2c33d0-8fd0-436a-8bf0-6b38ea7b5e4f" />
+
+## ALGORITHM:
+```python
+1. Start.
+2. Create a graph using an adjacency list.
+3. Initialize an empty visited set.
+4. Select the starting node.
+5. Check whether the node is visited.
+6. If not visited, print it and mark it as visited.
+7. Visit all adjacent unvisited nodes recursively.
+8. Repeat until all reachable nodes are visited.
+9. Stop.
+```
+
+## FLOWCHART:
+
+
+
+## Assignment 33 - Directed Graph
+## CODE:
+```
+graph = {
+    0: [1, 2],
+    1: [3],
+    2: [3],
+    3: []
+}
+
+for node in graph:
+    print(node, "->", graph[node])
 
 ```
 
 ## OUTPUT:
 
+<img width="467" height="217" alt="image" src="https://github.com/user-attachments/assets/9b7edc90-947f-42da-b70c-abc534fcd3b0" />
 
 
 ## ALGORITHM:
 ```python
-
+1. Start.
+2. Create a directed graph using an adjacency list.
+3. Store the outgoing edges of each vertex.
+4. Traverse each vertex.
+5. Display the vertex and its connected vertices.
+6. Stop.
 ```
 
 ## FLOWCHART:
 
 
 
-## Assignment 18 - 
+
+## Assignment 34 - Weighted Graph
 ## CODE:
 ```
+graph = {
+    0: [(1, 5), (2, 10)],
+    1: [(2, 3)],
+    2: []
+}
 
+for node in graph:
+    print(node, ":", graph[node])
 
 ```
 
 ## OUTPUT:
 
-
+<img width="392" height="206" alt="image" src="https://github.com/user-attachments/assets/1df4ee26-4a86-4084-9e22-9e8dd02821c7" />
 
 ## ALGORITHM:
 ```python
-
+1. Start.
+2. Create a weighted graph using an adjacency list.
+3. Store connected vertices with their weights.
+4. Traverse each vertex.
+5. Display the vertex and its adjacent vertices with weights.
+6. Stop.
 ```
 
 ## FLOWCHART:
 
 
 
-## Assignment 18 - 
+
+## Assignment 35 - Undirected Graph
 ## CODE:
 ```
+graph = {
+    0: [1, 2],
+    1: [0, 2],
+    2: [0, 1, 3],
+    3: [2]
+}
 
+for node in graph:
+    print(node, ":", graph[node])
 
 ```
 
 ## OUTPUT:
 
-
+<img width="402" height="230" alt="image" src="https://github.com/user-attachments/assets/dd84b110-e0c0-4946-8cdf-353ff162288b" />
 
 ## ALGORITHM:
 ```python
+1. Start.
+2. Create an undirected graph.
+3. Store the connected vertices in both directions.
+4. Traverse each vertex.
+5. Display each vertex and its adjacent vertices.
+6. Stop.
 
 ```
 
@@ -1084,123 +1248,256 @@ else:
 
 
 
-
-## Assignment 18 - 
+## Assignment 36 - Weighted Directed Graph
 ## CODE:
 ```
+graph = {
+    0: [(1, 5), (2, 10)],
+    1: [(2, 3)],
+    2: [(3, 2)],
+    3: []
+}
 
+for node in graph:
+    print(node, "->", graph[node])
+
+```
+
+## OUTPUT:
+<img width="430" height="213" alt="image" src="https://github.com/user-attachments/assets/e678a4e6-9a8c-4534-8a5d-16a39d41d1a2" />
+
+## ALGORITHM:
+```python
+1. Start.
+2. Create a directed weighted graph.
+3. Store outgoing edges with their weights.
+4. Traverse each vertex.
+5. Display the vertex and its outgoing edges with weights.
+6. Stop.
+```
+
+## FLOWCHART:
+
+
+## Assignment 37 - Weighted Undirected Graph
+## CODE:
+```
+graph = {
+    0: [(1, 5), (2, 10)],
+    1: [(0, 5), (2, 3)],
+    2: [(0, 10), (1, 3)]
+}
+
+for node in graph:
+    print(node, ":", graph[node])
 
 ```
 
 ## OUTPUT:
 
+<img width="402" height="221" alt="image" src="https://github.com/user-attachments/assets/10be63fa-8a48-4a14-9b2a-b1a40db28270" />
 
 
 ## ALGORITHM:
 ```python
-
+1. Start.
+2. Create an undirected weighted graph.
+3. Store each edge with its weight in both directions.
+4. Traverse each vertex.
+5. Display the vertex and its connected vertices with weights.
+6. Stop.
 ```
 
 ## FLOWCHART:
 
 
 
-
-## Assignment 18 - 
+## Assignment 38 - Dijkstra Algorithm
 ## CODE:
 ```
+import heapq
 
+graph = {
+    0: [(1, 4), (2, 1)],
+    1: [(3, 1)],
+    2: [(1, 2), (3, 5)],
+    3: []
+}
+
+dist = {i: float('inf') for i in graph}
+dist[0] = 0
+
+pq = [(0, 0)]
+
+while pq:
+    d, node = heapq.heappop(pq)
+
+    if d > dist[node]:
+        continue
+
+    for neighbour, weight in graph[node]:
+        new_dist = d + weight
+
+        if new_dist < dist[neighbour]:
+            dist[neighbour] = new_dist
+            heapq.heappush(pq, (new_dist, neighbour))
+
+for node in dist:
+    print(node, ":", dist[node])
+
+```
+
+## OUTPUT:
+<img width="462" height="223" alt="image" src="https://github.com/user-attachments/assets/d14c58b2-c948-4d14-95a0-3b6c4e6c4783" />
+
+## ALGORITHM:
+```python
+1. Start.
+2. Create a weighted graph.
+3. Initialize the distance of all vertices as infinity.
+4. Set the source vertex distance to zero.
+5. Insert the source vertex into a priority queue.
+6. Remove the vertex having the minimum distance.
+7. Calculate the distance to its adjacent vertices.
+8. Update the distance if a shorter path is found.
+9. Repeat until the priority queue becomes empty.
+10. Display the shortest distances.
+11. Stop.
+```
+
+## FLOWCHART:
+
+
+## Assignment 39 - Bellman Ford Algorithm
+## CODE:
+```
+V = 5
+
+edges = [
+    (0, 1, -1),
+    (0, 2, 4),
+    (1, 2, 3),
+    (1, 3, 2),
+    (1, 4, 2),
+    (3, 2, 5),
+    (3, 1, 1),
+    (4, 3, -3)
+]
+
+dist = [float('inf')] * V
+dist[0] = 0
+
+for i in range(V - 1):
+    for u, v, w in edges:
+        if dist[u] != float('inf') and dist[u] + w < dist[v]:
+            dist[v] = dist[u] + w
+
+for u, v, w in edges:
+    if dist[u] != float('inf') and dist[u] + w < dist[v]:
+        print("Negative cycle detected")
+        break
+else:
+    for i in range(V):
+        print(i, ":", dist[i])
 
 ```
 
 ## OUTPUT:
 
-
+<img width="426" height="240" alt="image" src="https://github.com/user-attachments/assets/e3499161-d11a-41c6-9528-ce6e30eb35c3" />
 
 ## ALGORITHM:
-```python
-
+```
+1. Start.
+2. Define the number of vertices and edges.
+3. Initialize all distances as infinity.
+4. Set the source vertex distance to zero.
+5. Repeat the relaxation process V-1 times.
+6. For every edge, calculate the new distance.
+7. Update the distance if a shorter path is found.
+8. Check all edges again for a negative weight cycle.
+9. If a negative cycle exists, display a message.
+10. Otherwise, display the shortest distances.
+11. Stop.
 ```
 
 ## FLOWCHART:
 
 
-
-## Assignment 18 - 
+## Assignment 40 - Execution Time
 ## CODE:
 ```
+import time
 
+def bubble_sort(arr):
+    n = len(arr)
+
+    for i in range(n):
+        for j in range(n - i - 1):
+            if arr[j] > arr[j + 1]:
+                arr[j], arr[j + 1] = arr[j + 1], arr[j]
+
+arr = [64, 34, 25, 12, 22, 11, 90]
+
+start = time.time()
+bubble_sort(arr)
+end = time.time()
+
+print("Sorted array:", arr)
+print("Execution time:", end - start, "seconds")
 
 ```
 
 ## OUTPUT:
 
-
+<img width="586" height="208" alt="image" src="https://github.com/user-attachments/assets/43a816af-c583-437b-9ecf-4142fdd00925" />
 
 ## ALGORITHM:
-```python
+```
+1. Start.
+2. Define a list of elements.
+3. Create a sorting function using Bubble Sort.
+4. Record the starting time.
+5. Perform Bubble Sort on the list.
+6. Record the ending time.
+7. Calculate execution time by subtracting start time from end time.
+8. Display the sorted list and execution time.
+9. Stop.
 
 ```
 
 ## FLOWCHART:
 
-
-## Assignment 18 - 
+## Assignment 41 - Memory Used
 ## CODE:
 ```
+import sys
 
+arr = [10, 20, 30, 40, 50]
+
+memory = sys.getsizeof(arr)
+
+print("Array:", arr)
+print("Memory used:", memory, "bytes")
 
 ```
 
 ## OUTPUT:
 
-
+<img width="412" height="186" alt="image" src="https://github.com/user-attachments/assets/3f7e3eb2-bb23-41b5-b64d-0eb042743984" />
 
 ## ALGORITHM:
-```python
-
+```
+1. Start.
+2. Create a list of elements.
+3. Use the sys.getsizeof() function to calculate memory usage.
+4. Store the memory size in a variable.
+5. Display the list and memory used in bytes.
+6. Stop.
 ```
 
 ## FLOWCHART:
 
-
-
-## Assignment 18 - 
-## CODE:
-```
-
-
-```
-
-## OUTPUT:
-
-
-
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
-
-
-## Assignment 18 - 
-## CODE:
-```
-
-
-```
-
-## OUTPUT:
-
-
-
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 
