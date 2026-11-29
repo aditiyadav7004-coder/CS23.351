@@ -106,13 +106,8 @@ else:
 
 <img width="412" height="265" alt="image" src="https://github.com/user-attachments/assets/26433478-9ac3-41c4-bfe1-849de811850a" />
 
+## FLOWCHART:<img width="735" height="588" alt="image" src="https://github.com/user-attachments/assets/38275c95-530e-4cf4-a8d7-9b82d4c875e3" />
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 <a id="assignment-02"></a>
@@ -137,13 +132,8 @@ else:
 
 <img width="373" height="240" alt="image" src="https://github.com/user-attachments/assets/b0fb314b-00ad-4a31-a1ef-ac2535238dd3" />
 
+## FLOWCHART:<img width="817" height="737" alt="image" src="https://github.com/user-attachments/assets/818ae4cd-573c-49df-b67f-593c01a0df63" />
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 <a id="assignment-03"></a>
@@ -179,12 +169,6 @@ match day:
 <img width="425" height="202" alt="image" src="https://github.com/user-attachments/assets/f67e210e-4ec1-4f10-811f-c0a54a5ba7e8" />
 
 
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 <a id="assignment-04"></a>
@@ -223,12 +207,8 @@ match choice:
 <img width="380" height="353" alt="image" src="https://github.com/user-attachments/assets/5c823618-d4fd-4966-b9de-e9603c262f1e" />
 
 
-## ALGORITHM:
-```python
+## FLOWCHART:<img width="1122" height="743" alt="Screenshot 2026-11-29 223734" src="https://github.com/user-attachments/assets/1eac48ea-c0fe-4b89-aad7-46aa24afe298" />
 
-```
-
-## FLOWCHART:
 
 
 
@@ -251,10 +231,17 @@ for i in range(1, 11):
 
 ## ALGORITHM:
 ```python
-
+Function Main
+ Declare Integer num
+ Declare Integer i
+Input num
+For i = 1 to 10
+ Output num & "x" & i & "=" & (num * i)
+End
+End
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="581" height="497" alt="image" src="https://github.com/user-attachments/assets/3965ef15-cc60-48ae-ab88-bd2e523db40e" />
 
 
 
@@ -276,14 +263,25 @@ print("Sum of even numbers =", total)
 
 <img width="471" height="186" alt="image" src="https://github.com/user-attachments/assets/a8c246ff-f015-446b-93e5-41d1e5efe1c8" />
 
-
-
 ## ALGORITHM:
 ```python
+Function Main
+Declare Integer n, i, sum
+Input n
+ Assign sum = 0
+For i = 1 to n
+If i % 2 == 0
+Assign sum = sum + i
+End
+ End
+Output "Sum of even numbers =" & sum
+End
 
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="538" height="525" alt="image" src="https://github.com/user-attachments/assets/1e1c204b-6b8d-4215-bb8c-e986833dcca6" />
+
+
 
 
 
@@ -310,11 +308,24 @@ print("Reversed number =", reverse)
 
 ## ALGORITHM:
 ```python
+Function Main
+ Declare Integer num, reverse, digit
+ Input num 26/106
+ Assign reverse = 0
+ While num > 0
+Assign digit = num % 10
+Assign reverse = reverse * 10 + digit
+ Assign num = num / 10
+End
+ Output "Reversed number =" & reverse
+End
 
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="567" height="535" alt="image" src="https://github.com/user-attachments/assets/580f8443-933f-4863-8967-9f5f4dac6041" />
 
+
+```
 
 
 <a id="assignment-08"></a>
@@ -334,14 +345,6 @@ for i in range(1, n + 1):
 ## OUTPUT:
 
 <img width="423" height="326" alt="image" src="https://github.com/user-attachments/assets/50a24d5a-d8ea-46b2-887e-f38e96f421ef" />
-
-
-## ALGORITHM:
-```python
-
-```
-
-## FLOWCHART:
 
 
 
@@ -372,10 +375,11 @@ if not found:
 
 ## ALGORITHM:
 ```python
-
+Function Main    Declare Integer Array arr[5]    Declare Integer key    Declare Integer i    Declare Boolean found    Assign arr[0] = 10    Assign arr[1] = 20    Assign arr[2] = 30    Assign arr[3] = 40    Assign arr[4] = 50    Assign i = 0    Assign found = False    Input key    While i < 5 AND found = False        If arr[i] == key            Assign found = True        Else            Assign i = i + 1        End    End    If found == True        Output "Element Found"    Else        Output "Element not found"    End End
 ```
 
-## FLOWCHART:
+## FLOWCHART:<img width="595" height="796" alt="image" src="https://github.com/user-attachments/assets/95062acb-7ad7-455f-ba31-b5413a6c0ef3" />
+
 
 
 
