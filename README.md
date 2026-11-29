@@ -36,7 +36,57 @@ Lakshmangarh, Rajasthan
 
 <div style="page-break-after: always;"></div>
 
+## TABLE OF CONTENTS
 
+| Assignment | Program |
+|---:|---|
+| 1 | [Assignment 1 – POSITIVE, NEGATIVE OR ZERO](#assignment-01) |
+| 2 | [Assignment 2 – Find the largest of three numbers using If-Else](#assignment-02) |
+| 3 | [Assignment 3 – Display the day of the week using Switch/Case](#assignment-03) |
+| 4 | [Assignment 4 – Simple calculator using Switch/Case](#assignment-04) |
+| 5 | [Assignment 5 – Multiplication table from 1 to 10 using a loop](#assignment-05) |
+| 6 | [Assignment 6 – Find the sum of all even numbers from 1 to N](#assignment-06) |
+| 7 | [Assignment 7 – Reverse the digits of a number using a loop](#assignment-07) |
+| 8 | [Assignment 8 – Display a pattern using nested loops](#assignment-08) |
+| 9 | [Assignment 9 – Search for an element in an array using Linear Search](#assignment-09) |
+| 10 | [Assignment 10 – Find the largest element in an array](#assignment-10) |
+| 11 | [Assignment 11 – Find the smallest element in an array](#assignment-11) |
+| 12 | [Assignment 12 – Sort an array in ascending order using Bubble Sort](#assignment-12) |
+| 13 | [Assignment 13 – Sort an array in descending order](#assignment-13) |
+| 14 | [Assignment 14 – Insert a new element at the end of an array](#assignment-14) |
+| 15 | [Assignment 15 – Insert a new element at a specified position in an array](#assignment-15) |
+| 16 | [Assignment 16 – Delete an element from a specified position in an array](#assignment-16) |
+| 17 | [Assignment 17 – Delete a given value from an array by searching for it](#assignment-17) |
+| 18 | [Assignment 18 – Bellman-Ford Algorithm](#assignment-18) |
+| 19 | [Assignment 19 – Dijkstra's Algorithm](#assignment-19) |
+| 20 | [Assignment 20 – Depth First Search (DFS)](#assignment-20) |
+| 21 | [Assignment 21 – Breadth First Search (BFS)](#assignment-21) |
+| 22 | [Assignment 22 – Graph Creation Using User Input](#assignment-22) |
+| 23 | [Assignment 23 – Represent Given Directed Graphs](#assignment-23) |
+| 24 | [Assignment 24 – Graph Representation Using Classes and Objects](#assignment-24) |
+| 25 | [Assignment 25 – Fibonacci Series Using Recursion](#assignment-25) |
+| 26 | [Assignment 26 – Sum of Numbers Using Recursion](#assignment-26) |
+| 27 | [Assignment 27 – Factorial Using Recursion](#assignment-27) |
+| 28 | [Assignment 28 – Delete Element by Value in Array](#assignment-28) |
+| 29 | [Assignment 29 – Graphs](#assignment-29) |
+| 30 | [Assignment 30 – Graphs 2 (Adjacency Matrix)](#assignment-30) |
+| 31 | [Assignment 31 – BFS (Breadth First Search)](#assignment-31) |
+| 32 | [Assignment 32 – DFS (Depth First Search)](#assignment-32) |
+| 33 | [Assignment 33 – Directed Graph](#assignment-33) |
+| 34 | [Assignment 34 – Weighted Graph](#assignment-34) |
+| 35 | [Assignment 35 – Undirected Graph](#assignment-35) |
+| 36 | [Assignment 36 – Weighted Directed Graph](#assignment-36) |
+| 37 | [Assignment 37 – Weighted Undirected Graph](#assignment-37) |
+| 38 | [Assignment 38 – Dijkstra Algorithm](#assignment-38) |
+| 39 | [Assignment 39 – Bellman Ford Algorithm](#assignment-39) |
+| 40 | [Assignment 40 – Execution Time](#assignment-40) |
+| 41 | [Assignment 41 – Memory Used](#assignment-41) |
+
+<div style="page-break-after: always;"></div>
+
+
+
+<a id="assignment-01"></a>
 ## Assignment 1 - POSITIVE, NEGATIVE OR ZERO
 
 ## CODE:
@@ -65,6 +115,7 @@ else:
 ## FLOWCHART:
 
 
+<a id="assignment-02"></a>
 ## Assignment 2 -Find the largest of three numbers using If-Else
 ## CODE:
 ```
@@ -95,6 +146,7 @@ else:
 ## FLOWCHART:
 
 
+<a id="assignment-03"></a>
 ## Assignment 3 - Display the day of the week using Switch/Case
 
 ## CODE:
@@ -135,6 +187,7 @@ match day:
 ## FLOWCHART:
 
 
+<a id="assignment-04"></a>
 ## Assignment 4 - Simple calculator using Switch/Case
 ## CODE:
 ```
@@ -179,6 +232,7 @@ match choice:
 
 
 
+<a id="assignment-05"></a>
 ## Assignment 5 - Multiplication table from 1 to 10 using a loop
 ## CODE:
 ```
@@ -204,6 +258,7 @@ for i in range(1, 11):
 
 
 
+<a id="assignment-06"></a>
 ## Assignment 6 - Find the sum of all even numbers from 1 to N
 ## CODE:
 ```
@@ -232,6 +287,7 @@ print("Sum of even numbers =", total)
 
 
 
+<a id="assignment-07"></a>
 ## Assignment 7 - Reverse the digits of a number using a loop
 
 ## CODE:
@@ -261,6 +317,7 @@ print("Reversed number =", reverse)
 
 
 
+<a id="assignment-08"></a>
 ## Assignment 8 - Display a pattern using nested loops
 
 ## CODE:
@@ -288,6 +345,7 @@ for i in range(1, n + 1):
 
 
 
+<a id="assignment-09"></a>
 ## Assignment 9 -  Search for an element in an array using Linear Search
 
 ## CODE:
@@ -321,6 +379,7 @@ if not found:
 
 
 
+<a id="assignment-10"></a>
 ## Assignment 10 - Find the largest element in an array
 ## CODE:
 ```
@@ -350,6 +409,7 @@ print("Largest element =", largest)
 
 
 
+<a id="assignment-11"></a>
 ## Assignment 11 - Find the smallest element in an array
 ## CODE:
 ```
@@ -379,6 +439,7 @@ print("Smallest element =", smallest)
 
 
 
+<a id="assignment-12"></a>
 ## Assignment 12 - Sort an array in ascending order using Bubble Sort
 
 ## CODE:
@@ -411,6 +472,7 @@ print("Ascending order:", arr)
 
 
 
+<a id="assignment-13"></a>
 ## Assignment 13 - Sort an array in descending order
 ## CODE:
 ```
@@ -442,6 +504,7 @@ print("Descending order:", arr)
 
 
 
+<a id="assignment-14"></a>
 ## Assignment 14 - Insert a new element at the end of an array
 
 ## CODE:
@@ -470,6 +533,7 @@ print("Updated array:", arr)
 
 
 
+<a id="assignment-15"></a>
 ## Assignment 15 - Insert a new element at a specified position in an array
 
 ## CODE:
@@ -501,6 +565,7 @@ else:
 
 
 
+<a id="assignment-16"></a>
 ## Assignment 16 - Delete an element from a specified position in an array
 ## CODE:
 ```
@@ -530,6 +595,7 @@ else:
 
 
 
+<a id="assignment-17"></a>
 ## Assignment 17 -  Delete a given value from an array by searching for it
 ## CODE:
 ```
@@ -559,6 +625,7 @@ else:
 
 
 
+<a id="assignment-18"></a>
 ## Assignment 18 - Bellman-Ford Algorithm
 ## CODE:
 ```
@@ -609,6 +676,7 @@ bellman_ford(None, vertices, edges, source)
 ## FLOWCHART:
 
 
+<a id="assignment-19"></a>
 ## Assignment 19 - Dijkstra's Algorithm
 ## CODE:
 ```
@@ -668,6 +736,7 @@ dijkstra(graph, source)
 
 ## FLOWCHART:
 
+<a id="assignment-20"></a>
 ## Assignment 20 - Depth First Search (DFS)
 ## CODE:
 ```
@@ -709,6 +778,7 @@ dfs(graph, 'A')
 
 ## FLOWCHART:
 
+<a id="assignment-21"></a>
 ## Assignment 21 - Breadth First Search (BFS)
 ## CODE:
 ```
@@ -755,6 +825,7 @@ bfs(graph, 'A')
 
 ## FLOWCHART:
 
+<a id="assignment-22"></a>
 ## Assignment 22 - Graph Creation Using User Input
 ## CODE:
 ```
@@ -793,6 +864,7 @@ for vertex in graph:
 
 ## FLOWCHART:
 
+<a id="assignment-23"></a>
 ## Assignment 23 - Represent Given Directed Graphs
 ## CODE:
 ```
@@ -822,6 +894,7 @@ for vertex in graph:
 ## FLOWCHART:
 
 
+<a id="assignment-24"></a>
 ## Assignment 24 - Graph Representation Using Classes and Objects
 ## CODE:
 ```
@@ -866,6 +939,7 @@ g.display()
 ## FLOWCHART:
 
 
+<a id="assignment-25"></a>
 ## Assignment 25 - Fibonacci Series Using Recursion
 ## CODE:
 ```
@@ -897,6 +971,7 @@ else:
 
 ## FLOWCHART:
 
+<a id="assignment-26"></a>
 ## Assignment 26 - Sum of Numbers Using Recursion
 ## CODE:
 ```
@@ -928,6 +1003,7 @@ else:
 
 ## FLOWCHART:
 
+<a id="assignment-27"></a>
 ## Assignment 27 - Factorial Using Recursion
 ## CODE:
 ```
@@ -959,6 +1035,7 @@ else:
 
 ## FLOWCHART:
 
+<a id="assignment-28"></a>
 ## Assignment 28 - Delete Element by Value in Array
 ## CODE:
 ```
@@ -987,6 +1064,7 @@ else:
 
 ## FLOWCHART:
 
+<a id="assignment-29"></a>
 ## Assignment 29 - Graphs
 ## CODE:
 ```
@@ -1018,6 +1096,7 @@ for node in graph:
 
 ## FLOWCHART:
 
+<a id="assignment-30"></a>
 ## Assignment 30 - Graphs 2 (Adjacency Matrix)
 ## CODE:
 ```
@@ -1055,6 +1134,7 @@ for row in graph:
 ## FLOWCHART:
 
 
+<a id="assignment-31"></a>
 ## Assignment 31 - BFS (Breadth First Search)
 ## CODE:
 ```
@@ -1102,6 +1182,7 @@ while queue:
 
 
 
+<a id="assignment-32"></a>
 ## Assignment 32 - DFS (Depth First Search)
 ## CODE:
 ```
@@ -1146,6 +1227,7 @@ dfs(0)
 
 
 
+<a id="assignment-33"></a>
 ## Assignment 33 - Directed Graph
 ## CODE:
 ```
@@ -1181,6 +1263,7 @@ for node in graph:
 
 
 
+<a id="assignment-34"></a>
 ## Assignment 34 - Weighted Graph
 ## CODE:
 ```
@@ -1214,6 +1297,7 @@ for node in graph:
 
 
 
+<a id="assignment-35"></a>
 ## Assignment 35 - Undirected Graph
 ## CODE:
 ```
@@ -1248,6 +1332,7 @@ for node in graph:
 
 
 
+<a id="assignment-36"></a>
 ## Assignment 36 - Weighted Directed Graph
 ## CODE:
 ```
@@ -1279,6 +1364,7 @@ for node in graph:
 ## FLOWCHART:
 
 
+<a id="assignment-37"></a>
 ## Assignment 37 - Weighted Undirected Graph
 ## CODE:
 ```
@@ -1312,6 +1398,7 @@ for node in graph:
 
 
 
+<a id="assignment-38"></a>
 ## Assignment 38 - Dijkstra Algorithm
 ## CODE:
 ```
@@ -1368,6 +1455,7 @@ for node in dist:
 ## FLOWCHART:
 
 
+<a id="assignment-39"></a>
 ## Assignment 39 - Bellman Ford Algorithm
 ## CODE:
 ```
@@ -1424,6 +1512,7 @@ else:
 ## FLOWCHART:
 
 
+<a id="assignment-40"></a>
 ## Assignment 40 - Execution Time
 ## CODE:
 ```
@@ -1468,6 +1557,7 @@ print("Execution time:", end - start, "seconds")
 
 ## FLOWCHART:
 
+<a id="assignment-41"></a>
 ## Assignment 41 - Memory Used
 ## CODE:
 ```
